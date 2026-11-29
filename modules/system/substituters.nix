@@ -25,6 +25,11 @@ let
       publicKey = "umbriel.cachix.org-1:JfNq/2yg2S6D6z4Z2dVSZrZlDPQTKtexB6GAVLD98nw=";
       priority = 5;
     }
+    {
+      url = "https://beisudrop.cachix.org";
+      publicKey = "beisudrop.cachix.org-1:plmztCoPbUxRB7UeHV4ONFAASi956CvRuti3C58TnMk=";
+      priority = 6;
+    }
   ];
 in
 {
