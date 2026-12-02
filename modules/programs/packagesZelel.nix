@@ -7,6 +7,9 @@
     }:
     {
       home.packages = with pkgs; [
+        v4l-utils
+        pciutils
+        libcamera
         jq
         mpv
         pwvucontrol

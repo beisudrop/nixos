@@ -171,17 +171,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1794906521,
-        "narHash": "sha256-B3ox9O5jQ7/RU2IECjP6MtA0BRqL9+yunGJRow0c1gA=",
-        "owner": "NixOS",
+        "lastModified": 1795985235,
+        "narHash": "sha256-RmZuHFgCShdid86f0j8KLjhTpLiJ3GKUftVpl/aJUCQ=",
+        "owner": "beisudrop",
         "repo": "nixos-hardware",
-        "rev": "d9da8426d86bd7e937226f5ecef1df1504ead2e8",
+        "rev": "80bb0169d3b475a155780c6eed85c9a116ad6a57",
         "type": "github"
       },
       "original": {
-        "owner": "NixOS",
+        "owner": "beisudrop",
         "repo": "nixos-hardware",
-        "rev": "d9da8426d86bd7e937226f5ecef1df1504ead2e8",
         "type": "github"
       }
     },

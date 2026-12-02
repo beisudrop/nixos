@@ -98,6 +98,9 @@
           };
 
           hardware.microsoft-surface.kernelVersion = "longterm";
+          hardware.ipu6.enable = true;
+          hardware.ipu6.platform = "ipu6";
+          services.v4l2-relayd.instances.ipu6.enable = true;
 
           services.iptsd = {
             enable = true;
