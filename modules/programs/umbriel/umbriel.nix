@@ -31,7 +31,7 @@
         services.getty.autologinUser = "${user}";
         environment.loginShellInit = ''
           if [ "$(tty)" = "/dev/tty1" ]; then
-            umbriel
+            exec umbriel
           fi
         '';
         home-manager.users."${user}".imports = [ self.modules.homeManager.umbriel ];

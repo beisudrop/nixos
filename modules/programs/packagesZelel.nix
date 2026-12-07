@@ -17,7 +17,7 @@
         qt6Packages.qt6ct
         onlyoffice-desktopeditors
         jellyfin-desktop
-        inputs.hexecute.packages.${pkgs.system}.default
+        inputs.hexecute.packages.${pkgs.stdenv.hostPlatform.system}.default
       ];
     };
 }

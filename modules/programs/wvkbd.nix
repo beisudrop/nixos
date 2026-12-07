@@ -19,9 +19,6 @@
       nixos.wvkbd-overlay = { ... }: {
         nixpkgs.overlays = [
           (self: super: {
-            # Bind wl_compositor with the advertised version instead of
-            # unconditionally requesting version 6, which libwayland rejects
-            # on compositors that only expose version 5.
             wvkbd = super.wvkbd.overrideAttrs (old: {
               postPatch = (old.postPatch or "") + ''
                 substituteInPlace main.c \
