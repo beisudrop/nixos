@@ -36,5 +36,5 @@ jobs:
       - name: Build Surface kernel
         run: |
           nix build \
-            .#nixosConfigurations.zelel.config.boot.kernelPackages.kernel \
+            .#nixosConfigurations.zelel-cachix.config.system.build.toplevel \
             --print-out-paths
