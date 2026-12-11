@@ -33,7 +33,7 @@
         nil # nix language server
         nixfmt # nix formatter
         onlyoffice-desktopeditors
-        pinnedPkgs.opencode
+        opencode
         osu-lazer-bin
         p7zip
         perl
@@ -49,6 +49,7 @@
         ryubing
         sabnzbd # nzb download
         setxkbmap # x11 us de swap for 東方11
+        sfizz-ui
         sshfs # mount filesystem
         tesseract # ocr
         timg # terminal images
