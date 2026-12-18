@@ -90,7 +90,7 @@ let
               shell = pkgs.zsh;
             };
             hardware.graphics.enable = true;
-            hardware.microsoft-surface.kernelVersion = "longterm";
+            hardware.microsoft-surface.kernelVersion = "stable";
             hardware.ipu6.enable = true;
             hardware.ipu6.platform = "ipu6";
             services.v4l2-relayd.instances.ipu6.enable = true;
